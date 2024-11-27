@@ -1,1 +1,3 @@
-<span>Welcome to the Downpour wiki, the in-depth glossary written to cure your confusions</span>
+Welcome to the <span style="color: blue;">Downpour</span> wiki, the in-depth glossary written to cure your confusions
+
+sdaasdaddasads
