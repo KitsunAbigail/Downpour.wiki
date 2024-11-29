@@ -1,3 +1,11 @@
-Welcome to the <span style="color: blue;">Downpour</span> wiki, the in-depth glossary written to cure your confusions
+Welcome to the Downpour wiki, the in-depth glossary written to cure your confusions about the mod.
 
-sdaasdaddasads
+[https://mediawiki.org MediaWiki]
+
+
+== Download Links ==
+MCreator: https://mcreator.net/modification/110753/downpour
+
+Modrinth: https://modrinth.com/mod/konkondownpour
+
+CurseForge: https://curseforge.com/minecraft/mc-mods/downpour
