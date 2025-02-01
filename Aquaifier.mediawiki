@@ -1,0 +1,31 @@
+An <b>aquaifier</b> is a utility block used for rain rituals. 
+
+<h1>Obtaining</h1>
+An aquaifier can be picked up using an [https://minecraft.wiki/w/Iron_pickaxe iron pickaxe] or better. If mined with any other tool, it does not drop itself.
+
+<br>
+{| class="wikitable" style="margin:auto"
+|+ <b>Tool required: Pickaxe</b>
+|-
+! Type || Breaking time (sec)
+|-
+| None* || 30
+|-
+| Wooden* || 15
+|-
+| Stone* || 7.5
+|-
+| Iron || 1.5
+|-
+| Diamond || 1.15
+|-
+| Aquamarine || 1.1
+|-
+| Netherite || 1
+|-
+| Storm || 0.85
+|-
+| Golden || 2.5
+|}
+Any typing with a * next to its name indicates it cannot break the block.
+<references />
