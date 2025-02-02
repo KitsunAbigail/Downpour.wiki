@@ -12,7 +12,9 @@
   </tr>
   <tr>
     <td>Tool</td>
-    <td>[[https://u.cubeupload.com/PrincessAbigail/Screenshot20250202at.png]]</td>
+    <td>
+      [[https://u.cubeupload.com/PrincessAbigail/Screenshot20250202at.png]]
+    </td>
   </tr>
   <tr>
     <td>Blast resistance</td>
@@ -23,28 +25,29 @@
     <td>10</td>
   </tr>
   <tr>
-   <td>Luminous</td>
-   <td>No</td>
+    <td>Luminous</td>
+    <td>No</td>
   </tr>
   <tr>
     <td>Transparent</td>
     <td>No</td>
   </tr>
-<tr>
+  <tr>
     <td>Flammable</td>
     <td>No</td>
   </tr>
-<tr>
+  <tr>
     <td>Catches fire from Lava</td>
     <td>No</td>
   </tr>
 </table>
+
 An <b>aquaifier</b> is a utility block used for rain rituals. 
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 <h1>Obtaining</h1>
 <h3>Breaking</h3>
-An aquaifier can be picked up using an [https://minecraft.wiki/w/Iron_pickaxe iron pickaxe] or better. If mined with any other tool, it does not drop itself.
+An aquaifier can be picked up using an [iron pickaxe](https://minecraft.wiki/w/Iron_pickaxe) or better. If mined with any other tool, it does not drop itself.
 
 <br>
 <div style="text-align: center;">
@@ -101,12 +104,15 @@ Any typing with a * next to its name indicates it cannot break the block.
 <references />
 
 <h3>Crafting</h3>
-{| class="wikitable" style="margin:auto"
-|-
-! Ingredients || Crafting Recipe
-|-
-| Rain Candle + Rain Slate + <br> Rain Sigil Block + Blank Sigil Block || [[https://u.cubeupload.com/PrincessAbigail/aquarecipe.png]]
-|}
+
+| Ingredients                                  | Crafting Recipe                                  |
+|----------------------------------------------|--------------------------------------------------|
+| Rain Candle + Rain Slate + Rain Sigil Block + Blank Sigil Block | ![Crafting Recipe](https://u.cubeupload.com/PrincessAbigail/aquarecipe.png) |
+
+
+
+
+
 <h1>Usage</h1>
 Aquaifiers cannot be pushed by pistons.
 
