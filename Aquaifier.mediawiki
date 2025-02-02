@@ -1,33 +1,79 @@
+<table align="right">
+  <tr>
+    <th>[[https://u.cubeupload.com/PrincessAbigail/aquaifiermodel.png]]</th>
+  </tr>
+  <tr>
+    <td>Renewable&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yes</td>
+  </tr>
+  <tr>
+    <td>Stackable&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yes (64)</td>
+  </tr>
+  <tr>
+    <td>Tool&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[https://u.cubeupload.com/PrincessAbigail/Screenshot20250202at.png]]</td>
+  </tr>
+  <tr>
+    <td>Stackable&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yes (64)</td>
+  </tr>
+</table>
 An <b>aquaifier</b> is a utility block used for rain rituals. 
 
+<br>
+<br>
 <h1>Obtaining</h1>
 <h3>Breaking</h3>
 An aquaifier can be picked up using an [https://minecraft.wiki/w/Iron_pickaxe iron pickaxe] or better. If mined with any other tool, it does not drop itself.
 
 <br>
-{| class="wikitable" style="margin:auto"
-|+ <b>Tool required: Pickaxe</b>
-|-
-! Type || Breaking time (sec)
-|-
-| None* || 30
-|-
-| Wooden* || 15
-|-
-| Stone* || 7.5
-|-
-| Iron || 1.5
-|-
-| Diamond || 1.15
-|-
-| Aquamarine || 1.1
-|-
-| Netherite || 1
-|-
-| Storm || 0.85
-|-
-| Golden || 2.5
-|}
+<div style="text-align: center;">
+  <table class="wikitable">
+    <tr>
+      <th>Required tool</th>
+      <td>Pickaxe</td>
+    </tr>
+    <tr>
+      <th>Type</th>
+      <th>Breaking time (sec)</th>
+    </tr>
+    <tr>
+      <td>None*</td>
+      <td>30</td>
+    </tr>
+    <tr>
+      <td>Wooden*</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>Stone*</td>
+      <td>7.5</td>
+    </tr>
+    <tr>
+      <td>Iron</td>
+      <td>1.5</td>
+    </tr>
+    <tr>
+      <td>Diamond</td>
+      <td>1.15</td>
+    </tr>
+    <tr>
+      <td>Aquamarine</td>
+      <td>1.1</td>
+    </tr>
+    <tr>
+      <td>Netherite</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Storm</td>
+      <td>0.85</td>
+    </tr>
+    <tr>
+      <td>Golden</td>
+      <td>2.5</td>
+    </tr>
+  </table>
+</div>
+
+
 Any typing with a * next to its name indicates it cannot break the block.
 <references />
 
