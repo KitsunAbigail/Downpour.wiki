@@ -62,6 +62,7 @@ An aquaifier can be picked up using an [iron pickaxe](https://minecraft.wiki/w/I
 
 Any typing with a * next to its name indicates it cannot break the block.
 
+
 ### Crafting
 | Ingredients                                  | Crafting Recipe                                  |
 |----------------------------------------------|--------------------------------------------------|
