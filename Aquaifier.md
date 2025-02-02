@@ -80,6 +80,8 @@ A rain ritual will be performed if the following conditions are met:
 
 If all conditions are met, then a rain ritual will be performed. If not, the aquaifier will make a hissing sound and the ritual will fail.
 
+[For a list of valid rain ritual recipes, click here.](https://github.com/KitsunAbigail/Downpour/wiki/Rain_Ritual)
+
 ### Drive Mounting
 Pressing <u><span title="Defaults to right click on mouse or left trigger on gamepad.">use</span></u> while sneaking on an aquaifier will open its interface. A drive can be placed in the lone slot, and it will result in special effects depending on the drive mounted.
 | Drive | Effect        |
@@ -89,3 +91,18 @@ Pressing <u><span title="Defaults to right click on mouse or left trigger on gam
 | Pearl Drive | Allows the aquaifier to perform rain rituals without any rain.
 | Storm Drive | Unlocks special rituals involving thunder.
 | Power Drive | Disables the aquaifier's ability to perform rain rituals, but allows it to store Forge Energy (FE) depending on how high the level of the rain altar is.
+
+# Data values
+### ID
+| Name | Identifier | Form | Translation key |
+|---------------|-----------------|-----------------|-----------------|
+| ![](https://u.cubeupload.com/PrincessAbigail/aquaifierfront.png) Aquaifier | `downpour:aquaifier` | Block & Item | block.downpour.aquaifier
+
+| Name | Identifier |
+|---------------|---------------|
+| ![](https://u.cubeupload.com/PrincessAbigail/aquaifierfront.png) Block entity | `downpour:aquaifier` |
+
+# Advancements
+| Icon | Advancement | In-game description | Actual requirements (if different) |
+|---------------|-----------------|-----------------|-----------------|
+| ![](https://u.cubeupload.com/PrincessAbigail/aquaifierfront.png) Aquaifier | Hydrator | Craft an Aquafier. Take inspiration with the formation of the ancient altars to create your own (or right click with the proper blocks) | Have an aquaifier in your inventory
