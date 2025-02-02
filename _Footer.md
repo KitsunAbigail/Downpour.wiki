@@ -1,1 +1,1 @@
-test footer
+[Back to home page](https://github.com/KitsunAbigail/Downpour/wiki)
