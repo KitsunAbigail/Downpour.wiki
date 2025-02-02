@@ -70,4 +70,21 @@ Any typing with a * next to its name indicates it cannot break the block.
 Aquaifiers cannot be pushed by pistons.
 
 ### Rain Rituals
-Pressing <u><span title="Defaults to right click on mouse or left trigger on gamepad.">use</span></u> on an aquaifier will attempt one of three functions. If the player is not sneaking or holding a block used to build a rain altar, it will attempt a rain ritual.
+Pressing <u><span title="Defaults to right click on mouse or left trigger on gamepad.">use</span></u> on an aquaifier while not sneaking or holding a block used to construct a rain altar will cause the aquaifier to attempt a rain ritual.
+
+A rain ritual will be performed if the following conditions are met:
+* It is currently raining, or the aquaifier has a rain/pearl drive mounted
+* The player has a valid recipe in their main/off-hand
+* The rain altar with the aquaifier is at a valid level depending on the recipe
+
+If all conditions are met, then a rain ritual will be performed. If not, the aquaifier will make a hissing sound and the ritual will fail.
+
+### Drive Mounting
+Pressing <u><span title="Defaults to right click on mouse or left trigger on gamepad.">use</span></u> while sneaking on an aquaifier will open its interface. A drive can be placed in the lone slot, and it will result in special effects depending on the drive mounted.
+| Drive | Effect        |
+|---------------|-----------------|
+| Rain Drive | Allows the aquaifier to store up to 10 buckets worth of rain to perform a rain ritual. Each ritual will deplete the storage unless it is raining. |
+| Fertility Drive | Accelerates the growth of nearby crops in a 12x12x12 vicinity of the aquaifier.
+| Pearl Drive | Allows the aquaifier to perform rain rituals without any rain.
+| Storm Drive | Unlocks special rituals involving thunder.
+| Power Drive | Disables the aquaifier's ability to perform rain rituals, but allows it to store Forge Energy (FE) depending on how high the level of the rain altar is.
