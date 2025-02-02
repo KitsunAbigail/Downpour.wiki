@@ -105,4 +105,4 @@ Pressing <u><span title="Defaults to right click on mouse or left trigger on gam
 # Advancements
 | Icon | Advancement | In-game description | Actual requirements (if different) |
 |---------------|-----------------|-----------------|-----------------|
-| ![](https://u.cubeupload.com/PrincessAbigail/aquaifierfront.png) Aquaifier | Hydrator | Craft an Aquafier. Take inspiration with the formation of the ancient altars to create your own (or right click with the proper blocks) | Have an aquaifier in your inventory
+| ![](https://u.cubeupload.com/PrincessAbigail/hydrator.png) | Hydrator | Craft an Aquafier. Take inspiration with the formation of the ancient altars to create your own (or right click with the proper blocks) | Have an aquaifier in your inventory
