@@ -13,7 +13,7 @@
   <tr>
     <td>Tool</td>
     <td>
-      [[https://u.cubeupload.com/PrincessAbigail/Screenshot20250202at.png]]
+      <span title="An iron pickaxe or better is required to mine this block">[[https://u.cubeupload.com/PrincessAbigail/Screenshot20250202at.png]]</span>
     </td>
   </tr>
   <tr>
