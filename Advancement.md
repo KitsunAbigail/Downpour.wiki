@@ -25,4 +25,4 @@ Icon frame (Incomplete) | Icon Frame (Complete) | Description |
 | ![](https://u.cubeupload.com/PrincessAbigail/sigilslate.png) | Occultist's Slate | Craft a sigil slate | — | `downpour:occultists_slate` | —
 | ![](https://u.cubeupload.com/PrincessAbigail/gettingstarted.png) | Getting Started with Rituals | Craft a blank sigil block, a necessity to create more sigils | Have a blank sigil block in your inventory | `downpour:getting_started_with_rituals` | —
 | ![](https://u.cubeupload.com/PrincessAbigail/sigilsight.png) | Philosopher's Stone | Craft the rain locus. It will be a necessity in figuring out what is needed (hint: the sigils are what you need for the altar) | Have a rain locus block in your inventory | `downpour:philosophers_stone` | —
-to create your own (or right click with the proper blocks) | Have an aquaifier in your inventory | `downpour:hydrator` | —
+| ![](https://u.cubeupload.com/PrincessAbigail/hydrator.png) | Hydrator | Craft an Aquafier. Take inspiration with the formation of the ancient altars to create your own (or right click with the proper blocks) | Have an aquaifier in your inventory | `downpour:hydrator` | —
